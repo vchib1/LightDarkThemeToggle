@@ -16,6 +16,7 @@ dependencies:
   light_dark_theme_toggle:
     path: "../"
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:light_dark_theme_toggle/src/painters/constants.dart';
 
 class EclipsePainter extends CustomPainter {

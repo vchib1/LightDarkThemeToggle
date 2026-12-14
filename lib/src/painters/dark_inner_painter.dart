@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:light_dark_theme_toggle/src/utils/get_radian.dart';
 
 class DarkInnerPainter extends CustomPainter {

@@ -1,3 +1,7 @@
+## 1.2.0
+
+* Updated to latest `Flutter` version `3.50.3`.
+
 ## 1.1.2
 
 * Added border radius to `innerMoon` and `halfSun` icon.
