@@ -27,7 +27,7 @@ in your app.
 
 ```yaml
 dependencies:
-  light_dark_theme_toggle: ^1.1.2
+  light_dark_theme_toggle: ^1.2.0
 ```
 
 2. Import the package in your Dart file:
